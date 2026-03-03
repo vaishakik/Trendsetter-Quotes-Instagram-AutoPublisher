@@ -1,0 +1,17 @@
+# Core pipeline
+requests>=2.31.0
+Pillow>=10.0.0
+opencv-python>=4.8.0
+pyttsx3>=2.90
+gTTS>=2.4.0
+# New Gemini SDK (replaces deprecated google-generativeai)
+google-genai>=1.0.0
+schedule>=1.2.0
+python-dotenv>=1.0.0
+colorama>=0.4.6
+pytz>=2023.3
+loguru>=0.7.0
+
+# Public app UI + scheduler
+streamlit>=1.32.0
+APScheduler>=3.10.4

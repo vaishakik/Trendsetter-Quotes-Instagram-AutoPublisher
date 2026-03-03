@@ -1,0 +1,19 @@
+.env
+data/settings.json
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# runtime outputs
+output/
+audio/
+logs/
+manual_posts/
+*.db
+*.log
+
+# local envs
+.venv/
+venv/
